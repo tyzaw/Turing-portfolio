@@ -1,0 +1,22 @@
+:root {
+  /* color variables */
+  --primary-color: #2a2e35;
+  --secondary-color: #c9ced6;
+  --tertiary-color: #212126;
+  --primary-assent-color: #ffb000;
+  --secondary-assent-color: #b11226;
+  --tertiary-assent-color: #dac490;
+  --Quaternary-assent-color: #302499;
+  --bg-gradient: radial-gradient(circle, #c9ced6 5%, #b7babe 15%, #2a2e35 90%);
+
+  /* font-family variables */
+  --Lato: "Lato", sans-serif;
+
+  /* font-size variables */
+  --font-base: 18px;
+  --font-small: clamp(0.667rem, 0.19vw, 0.778rem);
+  --font-normal: clamp(0.889rem, 0.19vw, 1rem);
+  --font-large: clamp(1.222rem, 0.39vw, 1.444rem);
+  --font-sub-header: clamp(1.444rem, 0.29vw, 1.611rem);
+  --font-main-header: clamp(2.333rem, 0.48vw, 2.611rem);
+}

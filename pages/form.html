@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- bootstrap css file -->
+    <link rel="stylesheet" href="../css/bootstrap/bootstrap.min.css">
+
+    <!-- bootstrap icon link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- custom css file -->
+    <link rel="stylesheet" href="../css/section.css">
+
+</head>
+
+<body>
+    <!--==============navbar start===============-->
+    <nav class="navbar navbar-expand-xl navbar-dark sticky-top  c-navbar-bg">
+        <div class="container px-5 c-header-area">
+            <a class="navbar-brand w-auto" href="#">Turing</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse c-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-lg-auto c-font-normal c-navbar-menus">
+                    <a class="btn me-0 me-xl-3 my-2 my-xl-0 rounded-pill nav-link c-font-color-navbar"
+                        href="../index.html">Profile</a>
+                    <div class="dropdown position-relative">
+                        <a class="btn me-0 me-xl-3 my-2 my-xl-0 rounded-pill nav-link dropdown-toggle c-dropdown-toggle c-font-color-navbar"
+                            href="./biography.html" role="button" data-bs-toggle="dropdown">Biography</a>
+                        <ul class="dropdown-menu position-absolute c-subnav-card">
+                            <li><a class="dropdown-item c-font-color-navbar" href="./biography.html#Early">Early
+                                    Life</a></li>
+                            <li><a class="dropdown-item c-font-color-navbar" href="./biography.html#Edu">Education</a>
+                            </li>
+                            <li><a class="dropdown-item c-font-color-navbar" href="./biography.html#Era">WW2
+                                    Era</a></li>
+                            <li><a class="dropdown-item c-font-color-navbar" href="./biography.html#Pwar">Postwar</a>
+                            </li>
+                            <li><a class="dropdown-item c-font-color-navbar" href="./biography.html#Legacy">Legacy</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <a class="btn me-0 me-xl-3 my-2 my-xl-0 rounded-pill nav-link c-font-color-navbar"
+                        href="./contributions.html">Contributions</a>
+                    <a class="btn my-2 my-xl-0 rounded-pill nav-link c-font-color-navbar" href="#">Contact
+                        Author</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- ============== navbar end   =============== -->
+    <!-- ============== form section start   =============== -->
+    <div class="c-form-con mt-5">
+        <div class="container">
+            <h1 class="text-center text-xl-start c-font-main-header c-font-color-assent-2 c-contact-title">Contact
+                Me
+                Anytime</h1>
+            <div class="row ">
+                <div class="col-12 col-xl-6">
+                    <div class="row justify-content-center g-1">
+                        <div class="text-center py-2 c-contact-tag">Feel free to reach out to collaborate or provide
+                            feedback on
+                            this portfolio.
+                        </div>
+                        <div class="col-4 text-center c-contact-info-bg py-1 me-1">
+                            <h2 class="c-font-normal fw-bold">Phone</h2>
+                            <i class="bi bi-telephone fs-2"></i>
+                            <div class="c-font-normal">09794586325</div>
+                        </div>
+                        <div class="col-4 text-center c-contact-info-bg py-1">
+                            <h2 class="c-font-normal fw-bold">Email</h2>
+                            <i class="bi bi-envelope fs-2"></i>
+                            <div class="c-font-normal">tyz@gmail.com</div>
+                        </div>
+                        <div class="col-4 text-center c-contact-info-bg py-1 me-1">
+                            <h2 class="c-font-normal fw-bold">Hours</h2>
+                            <i class="bi bi-clock fs-2"></i>
+                            <div class="c-font-normal">9AM - 5PM</div>
+                        </div>
+                        <div class="col-4 text-center c-contact-info-bg py-1">
+                            <h2 class="c-font-normal fw-bold">Office</h2>
+                            <i class="bi bi-buildings fs-2"></i>
+                            <div class="c-font-normal">Mon - Fri</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-xl-6 mt-5 mt-xl-0">
+                    <h2 class="pb-2 c-font-sub-header">Contact</h2>
+                    <form action="">
+                        <div class="mb-3 d-flex justify-content-start">
+                            <div class="form-floating c-first-name me-1">
+                                <input type="text" class="form-control" id="firstName" placeholder="Thu" autofocus
+                                    required>
+                                <label for="firstName" class="form-label">First Name</label>
+                            </div>
+                            <div class="form-floating c-first-name">
+                                <input type="text" class="form-control" id="lastName" placeholder="Ya" required>
+                                <label for="lastName" class="form-label">Last Name</label>
+                            </div>
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input type="email" class="form-control" id="userEmail" placeholder="name@example.com"
+                                required>
+                            <label for="userEmail" class="form-label">Email address</label>
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Title</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Partnership Proposal"
+                                required></input>
+                            <span class="form-text c-font-color-body opacity-50">Please enter the title of your
+                                contact.</span>
+                        </div>
+                        <div class="mb-3">
+                            <label for="Textarea1" class="form-label">Description</label>
+                            <textarea class="form-control" id="Textarea1" rows="3" required></textarea>
+                        </div>
+                        <!-- buttons section -->
+                        <button type="submit" class="c-tilt-button c-section-button me-1">
+                            <span>Submit</span>
+                        </button>
+                        <button type="reset" class="c-tilt-button c-section-button c-clear">
+                            <span>Clear</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ============== form section end   =============== -->
+    <!-- ============== footer section start   =============== -->
+    <footer class="container py-4 c-footer-area">
+        <div class="row">
+            <div class="col-12 col-lg-6 c-site-map-con">
+                <h4 class="c-font-sub-header">Site Map</h4>
+                <div class="c-site-map-wrap">
+                    <ul>
+                        <li><a href="../index.html"><i class="bi bi-diagram-2"></i> Profile</a></li>
+                        <li>
+                            <i class="bi bi-caret-down-fill"></i> Biography
+                            <div class="c-footer-sub-links c-font-normal">
+                                <span><i class="bi bi-diagram-2"></i></span>
+                                <a href="./biography.html">Early Life</a>
+                                <span><i class="bi bi-diagram-2"></i></span>
+                                <a href="./biography.html#Edu">Education</a>
+                                <span><i class="bi bi-diagram-2"></i></span>
+                                <a href="./biography.html#Era">WW2 Era</a>
+                                <span><i class="bi bi-diagram-2"></i></span>
+                                <a href="./biography.html#Legacy">Legacy</a>
+                            </div>
+                        </li>
+                        <li><a href="./contributions.html"><i class="bi bi-diagram-2"></i> Contribution</a></li>
+                        <li><a href="#"><i class="bi bi-diagram-2"></i> Contact Author</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6 c-reference-con">
+                <h4 class="c-font-sub-header">References</h4>
+                <div class="c-reference-wrap">
+                    <ul>
+                        <li>
+                            <a href="https://en.wikipedia.org/wiki/Alan_Turing">[Wikipedia] Alan Turing <i
+                                    class="bi bi-box-arrow-up-right"></i></a>
+                        </li>
+                        <li>
+                            <a href="https://www.youtube.com/watch?v=TWNs_MHXnpw">[YouTube] Interesting Codes from
+                                History (part 1) <i class="bi bi-box-arrow-up-right"></i></a>
+                        </li>
+                        <li> <a href="https://www.youtube.com/watch?v=cfRfSzrqw6Q">[YouTube] Interesting Codes from
+                                History (part 2) <i class="bi bi-box-arrow-up-right"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col text-center c-font-small">
+                <p>&copy; 2026 Thu Ya | Alan Turing Portfolio | All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+    <!-- ============== footer section end   =============== -->
+
+
+
+
+
+
+    <!-- bootstrap js file -->
+    <script src="../js/bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

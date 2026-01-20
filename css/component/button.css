@@ -1,0 +1,67 @@
+/* glowing golden button design */
+.c-golden-glow-button {
+  background-color: var(--secondary-color);
+  width: 145px;
+  padding: 0.5rem 1.25rem;
+  box-shadow:
+    rgba(255, 176, 0, 0.17) 0px -23px 25px 0px inset,
+    rgba(255, 176, 0, 0.15) 0px -36px 30px 0px inset,
+    rgba(255, 176, 0, 0.1) 0px -79px 40px 0px inset,
+    rgba(255, 176, 0, 0.06) 0px 2px 1px,
+    rgba(255, 176, 0, 0.09) 0px 4px 2px,
+    rgba(255, 176, 0, 0.09) 0px 8px 4px,
+    rgba(255, 176, 0, 0.09) 0px 16px 8px inset;
+  border: 2px solid var(--primary-assent-color);
+}
+.c-golden-glow-button:hover {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+.c-neumorphism-button {
+  /* width: 145px; */
+  border-radius: 105px;
+  background: linear-gradient(145deg, #f0f0f0, #cacaca);
+  box-shadow:
+    17px 17px 35px #9d9d9d,
+    -17px -17px 35px #ffffff;
+}
+/* Tilting button */
+.c-tilt-button {
+  /* background: #fff; */
+  border: none;
+  padding: 10px 20px;
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transform: skew(-21deg);
+}
+
+.c-tilt-button span {
+  display: inline-block;
+  transform: skew(21deg);
+}
+
+.c-tilt-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 100%;
+  left: 0;
+  background: rgb(20, 20, 20);
+  opacity: 0;
+  z-index: -1;
+  transition: all 1s;
+}
+
+/* .c-tilt-button:hover {
+  color: #fff;
+} */
+
+/* .c-tilt-button:hover::before {
+  left: 0;
+  right: 0;
+  opacity: 1;
+} */

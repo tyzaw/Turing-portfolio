@@ -1,0 +1,44 @@
+/* font face */
+@font-face {
+  font-family: "Lato";
+  src: url(../../typography/Lato/Lato-Regular.ttf);
+}
+
+/****** font-size global classes *******/
+/* Small text */
+.c-font-small {
+  font-size: var(--font-small); /*12px-14px*/
+}
+
+/* Normal text */
+.c-font-normal {
+  font-size: var(--font-normal); /* 16px–18px */
+}
+
+/* Big text */
+.c-font-large {
+  font-size: var(--font-large); /* 22px–26px */
+}
+
+/* Subheader */
+.c-font-sub-header {
+  font-size: var(--font-sub-header); /* 26px–29px */
+}
+
+/* Main header */
+.c-font-main-header {
+  font-size: var(--font-main-header); /* 42px–47px */
+}
+/******* font color global classes ********/
+.c-font-color-assent-2 {
+  color: var(--secondary-assent-color);
+}
+.c-font-color-body {
+  color: var(--secondary-color);
+}
+.c-font-color-navbar {
+  color: var(--secondary-color);
+}
+/* .c-font-color-contact {
+  color: var(--primary-color);
+} */

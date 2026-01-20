@@ -1,0 +1,334 @@
+/* import base */
+@import url(./base/variables.css);
+@import url(./base/base.css);
+@import url(./base/typography.css);
+/* import component */
+@import url(./component/button.css);
+@import url(./component/glass-card.css);
+@import url(./component/glowing-stick.css);
+/* import layout */
+@import url(./layout/header.css);
+@import url(./layout/footer.css);
+
+/******* Mobile Design (default) ********/
+/* hero section */
+.c-hero-section-area {
+  width: 100%;
+  min-height: 300px;
+}
+
+.c-hero-section-col {
+  position: relative;
+}
+
+.c-hero-section-img {
+  position: absolute;
+  width: 150px;
+  height: auto;
+  top: 40px;
+  left: 55%;
+}
+.c-shadow {
+  box-shadow: 10px 11px 5px -7px rgba(0, 0, 0, 0.61);
+  -webkit-box-shadow: 10px 11px 5px -7px rgba(0, 0, 0, 0.61);
+  -moz-box-shadow: 10px 11px 5px -7px rgba(0, 0, 0, 0.61);
+}
+/* profile section */
+.c-content-wrap > div > div:first-child {
+  position: relative;
+}
+.c-content-wrap > div > div:first-child::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--tertiary-assent-color);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 91%;
+}
+.c-content-wrap > div > div.c-role::after,
+.c-content-wrap > div > div.c-known::after {
+  top: 20%;
+}
+/* biography section */
+#c-bio-scrollspy a.active {
+  color: var(--secondary-assent-color);
+}
+#c-bio-scrollspy a {
+  color: var(--primary-color);
+}
+.c-contribution-con {
+  position: relative;
+}
+.c-bio-left-con {
+  position: absolute;
+  /* width: 250px; */
+  top: -10%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+}
+.c-bio-con {
+  padding: 0px;
+}
+.c-scrollspy-group {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid var(--primary-assent-color);
+  background-color: var(--secondary-color);
+  border-radius: 15px;
+  padding: 10px;
+}
+.c-scrollspy-group a {
+  text-decoration: none;
+}
+.c-scrollspy-con {
+  height: 600px;
+  overflow-y: auto;
+  scrollbar-width: none;
+  position: relative;
+  background-color: var(--tertiary-color);
+}
+.c-life {
+  height: 350px;
+  position: relative;
+}
+.c-bio-wrap:nth-child(even) {
+  background-color: var(--primary-color);
+}
+.c-early::after,
+.c-education::after,
+.c-ww2-era::after,
+.c-postwar::after,
+.c-legacy::after {
+  content: "Beginning";
+  position: absolute;
+  font-size: 3.8rem;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--secondary-color);
+  opacity: 0.2;
+  top: 10%;
+  right: 5%;
+}
+.c-education::after {
+  content: "Disciplin";
+  top: 15%;
+  left: 5%;
+}
+.c-ww2-era::after {
+  content: "War";
+  top: 13%;
+}
+.c-postwar::after {
+  content: "After";
+  top: 15%;
+  left: 5%;
+}
+.c-legacy::after {
+  content: "Endures";
+  top: 15%;
+  right: 5%;
+}
+.c-bio-header {
+  position: relative;
+}
+.c-modal-header {
+  position: relative;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+.c-red-line {
+  width: 100%;
+  height: 5px;
+  transform: skew(30deg);
+  background-color: var(--secondary-assent-color);
+}
+
+.c-section-button {
+  background: rgb(20, 20, 20);
+  color: #ffffff;
+  border-right: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+}
+.c-modal-con .modal .modal-dialog .modal-content {
+  background: transparent;
+}
+/* contribution section */
+.c-contribution-con {
+  margin-top: 8rem;
+}
+.card {
+  height: 400px;
+  background: var(--secondary-color);
+  color: var(--primary-color);
+}
+.card-science i {
+  color: var(--secondary-assent-color);
+}
+.card-blue i {
+  color: var(--Quaternary-assent-color);
+}
+.card-gold i {
+  color: var(--primary-assent-color);
+}
+/* form section */
+.c-contact-title {
+  font-size: 2rem;
+}
+.c-contact-tag {
+  position: relative;
+}
+.c-contact-tag::before {
+  content: "Contact";
+  position: absolute;
+  font-size: 3.8rem;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--secondary-color);
+  opacity: 0.1;
+  top: -60%;
+  right: 5%;
+}
+.c-contact-info-bg {
+  background: var(--primary-color);
+}
+.c-contact-tag {
+  opacity: 0.5;
+}
+.c-clear {
+  background: #ffffff;
+  color: #000000;
+}
+.c-clear:before {
+  transition: none;
+}
+.c-form-con .container {
+  width: 100%;
+}
+/******* Larger screens ********/
+@media (min-width: 518px) and (max-width: 1199px) {
+  .c-form-con .container {
+    width: 518px;
+  }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .card {
+    height: 350px;
+  }
+}
+@media (max-width: 487px) {
+  /* biography section */
+  .c-life {
+    width: 375px;
+    margin: 0px auto;
+  }
+}
+@media (min-width: 488px) and (max-width: 1200px) {
+  /* biography section */
+
+  .c-life {
+    width: 576px;
+    margin: 0px auto;
+  }
+}
+@media (min-width: 768px) {
+  .c-tilt-button:hover {
+    color: #000000;
+  }
+  .c-tilt-button:hover::before {
+    left: 0;
+    right: 0;
+    opacity: 1;
+    background: #ffffff;
+  }
+}
+@media (min-width: 1200px) {
+  /* biography section */
+
+  .c-life {
+    width: 576px;
+  }
+  .c-education,
+  .c-postwar {
+    margin-left: auto;
+  }
+  .c-bio-wrap {
+    padding: 0px 30px;
+  }
+
+  /* form section */
+  .c-contact-title {
+    margin-left: 4.5rem;
+  }
+}
+@media (min-width: 1400px) {
+  /* biography section */
+
+  .c-bio-wrap {
+    padding: 0px 130px;
+  }
+
+  /* contributions section */
+  .card {
+    height: 450px;
+  }
+  .c-card:hover {
+    filter: drop-shadow(0 -6px 14px var(--secondary-assent-color));
+  }
+  .c-card-container-blue:hover {
+    filter: drop-shadow(0 -6px 14px var(--Quaternary-assent-color));
+  }
+  .c-card-container-gold:hover {
+    filter: drop-shadow(0 -6px 14px var(--primary-assent-color));
+  }
+  .c-card-container-even:hover {
+    margin-top: 0px !important;
+    transition: 1s;
+  }
+  .c-card-container-odd:hover {
+    margin-top: 1.5rem;
+    transition: 0.5s;
+  }
+  /* form section */
+  .c-contact-title {
+    margin-left: 5.5rem;
+  }
+}
+@media (min-width: 493px) and (max-width: 576px) {
+  /* hero section */
+  .c-hero-section-img {
+    top: 66px;
+  }
+}
+
+@media (min-width: 577px) and (max-width: 1199px) {
+  /* hero section */
+  .c-hero-section-img {
+    width: 200px;
+    left: 70%;
+  }
+}
+@media (min-width: 997px) {
+  .c-content-wrap > div > div:first-child::after {
+    left: 90.3%;
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  /* hero section */
+  .c-hero-section-img {
+    width: 300px;
+    top: -100px;
+    left: 70%;
+  }
+}
+@media (min-width: 1400px) {
+  /* hero section */
+  .c-hero-section-img {
+    width: 300px;
+    top: -50px;
+    left: 20%;
+  }
+}

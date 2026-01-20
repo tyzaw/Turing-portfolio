@@ -1,0 +1,41 @@
+/* footer section start */
+/*-+-+-+ Mobile +-+-+-*/
+.c-site-map-con,
+.c-reference-con {
+  text-align: center;
+}
+.c-site-map-wrap ul,
+.c-reference-wrap ul {
+  list-style: none;
+  padding-left: 0px;
+}
+.c-site-map-wrap > ul > li {
+  padding-bottom: 5px;
+}
+.c-site-map-wrap ul li a,
+.c-reference-wrap ul li a {
+  text-decoration: none;
+  color: var(--secondary-color);
+}
+.c-site-map-con .c-site-map-bio {
+  font-size: var(--font-small);
+}
+@media (min-width: 992px) {
+  .c-site-map-con {
+    text-align: right;
+  }
+  .c-reference-con {
+    text-align: left;
+  }
+  .c-footer-area a {
+    color: #ffb000;
+    text-decoration: none;
+    opacity: 0.85;
+    transition: 0.3s;
+  }
+
+  .c-footer-area a:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+}
